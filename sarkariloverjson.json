@@ -1,0 +1,20 @@
+{
+  "name": "Sarkari Result",
+  "short_name": "SarkariResult",
+  "start_url": "https://www.sarkarilover.info",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#73004e",
+  "icons": [
+    {
+      "src": "https://www.sarkarilover.info/favicon.ico",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://www.sarkarilover.info/favicon.ico",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
